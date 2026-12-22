@@ -384,8 +384,8 @@ The following commands are commonly used during development. Refer to the projec
 | -------------------- | ------------------------------------------------- |
 | `npm install`        | Installs project dependencies.                    |
 | `npm run serve`      | Starts the local development server.              |
-| `npm run build-dev`  | Builds the application using development mode.    |
-| `npm run build-prod` | Builds the application using production mode.     |
+| `npm run build:dev`  | Builds the application using development mode.    |
+| `npm run build:prod` | Builds the application using production mode.     |
 | `npm run lint`       | Runs the configured linting checks, if available. |
 | `npm run seed`       | Fills the running emulators with demo data.       |
 
